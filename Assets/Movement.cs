@@ -18,7 +18,12 @@ public class Movement : MonoBehaviour
     private bool grounded = false;
     private bool groundedThisStep;
     private WeaponSwitcher weaponSwitcher;
+    private PlayerPhotonSoundManager playerPhotonSoundManager;
+    private float projectileFootstepTimer;
     private bool wasPlayingFire;
+    private bool wasUsingProjectileWeapon;
+    private Vector3 handRestPosition;
+    private Quaternion handRestRotation;
     private bool IsPlayingFire => weaponSwitcher != null && weaponSwitcher.CurrentWeapon != null && weaponSwitcher.CurrentWeapon.IsPlayingFire;
     public bool CanPlayFootstep => groundedThisStep && input.sqrMagnitude > 0.25f && !IsPlayingFire;
 
@@ -26,6 +31,17 @@ public class Movement : MonoBehaviour
     public Animation handAnimation;
     public AnimationClip handWalkAnimation;
     public AnimationClip idleAnimation;
+
+    [Header("Projectile Weapon Footsteps")]
+    [Min(0.05f)] public float projectileWalkStepInterval = 0.5f;
+    [Min(0.05f)] public float projectileSprintStepInterval = 0.35f;
+
+    void Awake()
+    {
+        if (handAnimation == null) return;
+        handRestPosition = handAnimation.transform.localPosition;
+        handRestRotation = handAnimation.transform.localRotation;
+    }
 
     public void StopHandAnimationForFire()
     {
@@ -37,6 +53,7 @@ public class Movement : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        playerPhotonSoundManager = GetComponent<PlayerPhotonSoundManager>();
         if (handAnimation != null) weaponSwitcher = handAnimation.GetComponent<WeaponSwitcher>();
     }
 
@@ -66,6 +83,15 @@ public class Movement : MonoBehaviour
     {
         groundedThisStep = grounded;
         bool playingFire = IsPlayingFire;
+        bool usingProjectileWeapon = weaponSwitcher != null && weaponSwitcher.CurrentWeapon != null &&
+                                     weaponSwitcher.CurrentWeapon.isProjectileWeapon;
+        if (usingProjectileWeapon && !wasUsingProjectileWeapon && handAnimation != null)
+        {
+            handAnimation.Stop();
+            handAnimation.transform.localPosition = handRestPosition;
+            handAnimation.transform.localRotation = handRestRotation;
+        }
+        wasUsingProjectileWeapon = usingProjectileWeapon;
         if (playingFire && !wasPlayingFire && handAnimation != null) handAnimation.Stop();
         wasPlayingFire = playingFire;
         if (grounded)
@@ -79,7 +105,7 @@ public class Movement : MonoBehaviour
             }
             else if (input.magnitude > 0.5)//没有跳跃有移动
             {
-                if (!playingFire && handAnimation != null && handWalkAnimation != null)
+                if (!playingFire && !usingProjectileWeapon && handAnimation != null && handWalkAnimation != null)
                 {
                     handAnimation.clip = handWalkAnimation;
                     handAnimation.Play();
@@ -89,7 +115,7 @@ public class Movement : MonoBehaviour
             }
             else//无跳跃无移动
             {
-                if (!playingFire && handAnimation != null && idleAnimation != null)
+                if (!playingFire && !usingProjectileWeapon && handAnimation != null && idleAnimation != null)
                 {
                     handAnimation.clip = idleAnimation;
                     handAnimation.Play();
@@ -106,7 +132,7 @@ public class Movement : MonoBehaviour
         else
         {
             // 离地后停止带脚步事件的 walk 动画。
-            if (!playingFire && handAnimation != null && idleAnimation != null && handAnimation.clip != idleAnimation)
+            if (!playingFire && !usingProjectileWeapon && handAnimation != null && idleAnimation != null && handAnimation.clip != idleAnimation)
             {
                 handAnimation.clip = idleAnimation;
                 handAnimation.Play();
@@ -128,6 +154,21 @@ public class Movement : MonoBehaviour
                     rb.velocity = velocity1;
             }
         }
+        if (usingProjectileWeapon && CanPlayFootstep && playerPhotonSoundManager != null)
+        {
+            float interval = Sprinting ? projectileSprintStepInterval : projectileWalkStepInterval;
+            projectileFootstepTimer += Time.fixedDeltaTime;
+            if (projectileFootstepTimer >= interval)
+            {
+                projectileFootstepTimer = 0f;
+                playerPhotonSoundManager.PlayFootstepSFX();
+            }
+        }
+        else
+        {
+            projectileFootstepTimer = 0f;
+        }
+
         grounded = false;//本轮结束，等待下一次落地检测设置为true
     }
 

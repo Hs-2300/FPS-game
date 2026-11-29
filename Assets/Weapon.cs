@@ -19,6 +19,12 @@ public class Weapon : MonoBehaviour
 
     // 每秒允许开火的次数。
     public float fireRate;
+
+    [Header("Projectile Weapon Settings")]
+    public bool isProjectileWeapon = false;
+    public GameObject projectile;
+    public Transform projectileExit;
+
     //命中特效
     [Header("VFX")]
     public GameObject hitVFX;
@@ -122,8 +128,16 @@ public class Weapon : MonoBehaviour
 
             RefreshAmmoUI();
 
-            // 执行一次命中检测。
-            Fire();
+            if (isProjectileWeapon)
+            {
+                ProjectileFire();
+            }
+            else
+            {
+                // 执行一次命中检测。
+                Fire();
+            }
+            
         }
 
         // 本帧按下 R 且备用弹匣数不是负数时，调用换弹方法。
@@ -136,6 +150,15 @@ public class Weapon : MonoBehaviour
         // if (recoiling) Recoil();
         // if (recovering) Recovering();
     }
+    void ProjectileFire()
+    {
+        GameObject myProjectile = PhotonNetwork.Instantiate
+        (projectile.name,
+        projectileExit.position,
+        projectileExit.rotation);
+        myProjectile.GetComponent<Explosive>().IsLocalExplosive = true;
+    }
+
     void Reload()
     {
         currentAction = StartCoroutine(ReloadAction());
