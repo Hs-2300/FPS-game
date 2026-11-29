@@ -128,10 +128,12 @@ public class Weapon : MonoBehaviour
 
             RefreshAmmoUI();
 
+            //火箭发射分支
             if (isProjectileWeapon)
             {
                 ProjectileFire();
             }
+            //枪支分支
             else
             {
                 // 执行一次命中检测。
@@ -152,12 +154,40 @@ public class Weapon : MonoBehaviour
     }
     void ProjectileFire()
     {
+        //PlayFireSequence()
+        //instantiate muzzleFlash
+        //PlayShootSound()
+        PlayFirePresentation();
+        //生成弹体
         GameObject myProjectile = PhotonNetwork.Instantiate
         (projectile.name,
         projectileExit.position,
         projectileExit.rotation);
         myProjectile.GetComponent<Explosive>().IsLocalExplosive = true;
     }
+
+    // 新增：开火时共用的表现逻辑（动画 + 枪口特效 + 音效）
+    void PlayFirePresentation()
+    {
+        if (fireClips != null && fireClips.Length > 0)
+        {
+            Movement movement = GetComponentInParent<Movement>();
+            if (movement != null) movement.StopHandAnimationForFire();
+            currentAction = StartCoroutine(PlayFireSequence());
+        }
+
+        if (muzzleFlash != null && muzzlePoint != null)
+        {
+            GameObject flash = Instantiate(muzzleFlash, muzzlePoint.position, muzzlePoint.rotation);
+            flash.transform.localScale *= muzzleFlashScale;
+            foreach (var particle in flash.GetComponentsInChildren<ParticleSystem>())
+                particle.Play();
+            Destroy(flash, 2f);
+        }
+
+        if (!shootSoundFromAnimationEvent) PlayShootSound();
+    }
+
 
     void Reload()
     {
@@ -259,20 +289,7 @@ public class Weapon : MonoBehaviour
     // 从摄像机位置沿摄像机正前方发出射线。
     void Fire()
     {
-        if (fireClips != null && fireClips.Length > 0)
-        {
-            Movement movement = GetComponentInParent<Movement>();
-            if (movement != null) movement.StopHandAnimationForFire();
-            currentAction = StartCoroutine(PlayFireSequence());
-        }
-        if (muzzleFlash != null && muzzlePoint != null)
-        {
-            GameObject flash = Instantiate(muzzleFlash, muzzlePoint.position, muzzlePoint.rotation);
-            flash.transform.localScale *= muzzleFlashScale;
-            foreach (var particle in flash.GetComponentsInChildren<ParticleSystem>())
-                particle.Play();
-            Destroy(flash, 2f);
-        }
+        PlayFirePresentation();  
 
         // 每次真正开火时启动后坐阶段。
         // recoiling = true;
@@ -321,9 +338,7 @@ public class Weapon : MonoBehaviour
                     hit.transform.gameObject.GetComponent<PhotonView>().RPC("TakeDamage",RpcTarget.All,damage);
                 }
             }
-        }
-        
-        
+        } 
     }
 
     // 计算本次后坐的目标位置，并让枪向该位置移动。

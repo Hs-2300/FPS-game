@@ -1455,6 +1455,8 @@ MonoBehaviour:
   handAnimation: {fileID: 6104520885428178001}
   handWalkAnimation: {fileID: 7400000, guid: 431348f4d5b8eda46b90a3b8b484ae4a, type: 2}
   idleAnimation: {fileID: 7400000, guid: 4d2d1c9d9c10476489fa36ad60062bb4, type: 2}
+  projectileWalkStepInterval: 0.5
+  projectileSprintStepInterval: 0.35
 --- !u!54 &7114448478021287070
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1611,7 +1613,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 4b4ae3041a658a74389267ad5a0085dd, type: 3}
   - {fileID: 8300000, guid: 3d986963fb0a8cd4b8ceb59bf3ea9673, type: 3}
   - {fileID: 8300000, guid: bdefafad43f5c3a40b069b5bd41763b7, type: 3}
-  - {fileID: 8300000, guid: 9e8ce47cf1f944a458b1eeaa2d8e7748, type: 3}
+  - {fileID: 8300000, guid: 07d1328ed476a7047b731844995ffe70, type: 3}
 --- !u!95 &4824265210178432295
 Animator:
   serializedVersion: 5
@@ -3180,11 +3182,11 @@ MonoBehaviour:
   hitVFX: {fileID: 851390242896032332, guid: 650ca380712dee945b4f7a9908f809fd, type: 3}
   muzzlePoint: {fileID: 3401386559321053846}
   muzzleFlash: {fileID: 179846, guid: a7730127594a3ad46a512f70521a6446, type: 3}
-  muzzleFlashScale: 0.1
+  muzzleFlashScale: 1
   mag: 5
   ammo: 2
   magAmmo: 2
-  shootSFXIndex: 1
+  shootSFXIndex: 3
   playerPhotonSoundManager: {fileID: 8770584293530016558}
   shootSoundFromAnimationEvent: 0
   magText: {fileID: 7806750226341224360}
