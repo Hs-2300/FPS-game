@@ -46,6 +46,7 @@ MonoBehaviour:
   - PlayFootSstepSFX_RPC
   - PlayFootStep_RPC
   - PlayShootSFX_RPC
+  - SendChatMessage
   DisableAutoOpenWizard: 1
   ShowSettings: 1
   DevRegionSetOnce: 0
