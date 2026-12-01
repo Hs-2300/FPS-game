@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3401386559321053846}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MuzzlePoint (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74,7 +74,7 @@ GameObject:
   - component: {fileID: 1024424660975000802}
   - component: {fileID: 5993761829901077534}
   - component: {fileID: 5912167077260714887}
-  - component: {fileID: 8807866121302032791}
+  - component: {fileID: 4988163733324794856}
   m_Layer: 0
   m_Name: Main Camera ---Disabled
   m_TagString: MainCamera
@@ -175,7 +175,7 @@ MonoBehaviour:
   smoothing: {x: 3, y: 3}
   characterBody: {fileID: 4565314798187658049}
   scoped: 0
---- !u!124 &8807866121302032791
+--- !u!124 &4988163733324794856
 Behaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -456,7 +456,7 @@ GameObject:
   - component: {fileID: 270782710038000586}
   - component: {fileID: 6762145813167466034}
   - component: {fileID: 4213040374432445121}
-  - component: {fileID: 236341221760597543}
+  - component: {fileID: 5288483013047656781}
   m_Layer: 6
   m_Name: WeaponCam
   m_TagString: Untagged
@@ -539,7 +539,7 @@ AudioListener:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1103164158448018518}
   m_Enabled: 1
---- !u!124 &236341221760597543
+--- !u!124 &5288483013047656781
 Behaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1279,7 +1279,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7769317425911825015}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MuzzlePoint (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1295,7 +1295,7 @@ Transform:
   m_GameObject: {fileID: 4461803458463086385}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.05670762, y: 1.46, z: 0.633}
+  m_LocalPosition: {x: 0.05670762, y: 1.465, z: 0.652}
   m_LocalScale: {x: 1, y: 0.7120735, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1310,7 +1310,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7853326872229440615}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MuzzlePoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1326,7 +1326,7 @@ Transform:
   m_GameObject: {fileID: 4515744726303483697}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.05670762, y: 1.46, z: 0.633}
+  m_LocalPosition: {x: 0.05670762, y: 1.463, z: 0.656}
   m_LocalScale: {x: 1, y: 0.7120735, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2544,8 +2544,8 @@ MonoBehaviour:
   projectileExit: {fileID: 0}
   hitVFX: {fileID: 851390242896032332, guid: 650ca380712dee945b4f7a9908f809fd, type: 3}
   muzzlePoint: {fileID: 7769317425911825015}
-  muzzleFlash: {fileID: 179846, guid: a7730127594a3ad46a512f70521a6446, type: 3}
-  muzzleFlashScale: 0.1
+  muzzleFlash: {fileID: 160582, guid: d3d52174e8772f244a556643b5edebef, type: 3}
+  muzzleFlashScale: 0.05
   mag: 5
   ammo: 30
   magAmmo: 30
@@ -3204,7 +3204,7 @@ MonoBehaviour:
   projectileExit: {fileID: 3401386559321053846}
   hitVFX: {fileID: 851390242896032332, guid: 650ca380712dee945b4f7a9908f809fd, type: 3}
   muzzlePoint: {fileID: 3401386559321053846}
-  muzzleFlash: {fileID: 179846, guid: a7730127594a3ad46a512f70521a6446, type: 3}
+  muzzleFlash: {fileID: 110062, guid: 724c38b881284d84ca42b4bd30f62b28, type: 3}
   muzzleFlashScale: 1
   mag: 5
   ammo: 2
@@ -5323,14 +5323,14 @@ MonoBehaviour:
   damage: 25
   pelletCount: 1
   sprayMultiplier: 0.1
-  camera: {fileID: 1024424660975000802}
+  camera: {fileID: 6762145813167466034}
   fireRate: 10
   isProjectileWeapon: 0
   projectile: {fileID: 0}
   projectileExit: {fileID: 0}
   hitVFX: {fileID: 851390242896032332, guid: 650ca380712dee945b4f7a9908f809fd, type: 3}
   muzzlePoint: {fileID: 7853326872229440615}
-  muzzleFlash: {fileID: 1145791959467088, guid: 1f6cd59b6cb9b30479cb9701829d3c16, type: 3}
+  muzzleFlash: {fileID: 153266, guid: 38456d214a3466d4eacd60d4177a7c1c, type: 3}
   muzzleFlashScale: 0.1
   mag: 5
   ammo: 30
@@ -5509,7 +5509,7 @@ MonoBehaviour:
   projectileExit: {fileID: 0}
   hitVFX: {fileID: 851390242896032332, guid: 650ca380712dee945b4f7a9908f809fd, type: 3}
   muzzlePoint: {fileID: 5850562315927670577}
-  muzzleFlash: {fileID: 183908, guid: fa6d29df930056640bf15fb9b6a54e4a, type: 3}
+  muzzleFlash: {fileID: 183908, guid: 64bc6401e93ca2c4397a0f54fee15528, type: 3}
   muzzleFlashScale: 0.3
   mag: 5
   ammo: 3
