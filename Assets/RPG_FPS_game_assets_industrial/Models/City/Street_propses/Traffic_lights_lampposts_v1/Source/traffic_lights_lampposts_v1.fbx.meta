@@ -1,0 +1,214 @@
+fileFormatVersion: 2
+guid: 8b3ef4b585bd94b419c4a8ef5d91ab0b
+timeCreated: 1513226329
+licenseType: Store
+ModelImporter:
+  serializedVersion: 19
+  fileIDToRecycleName:
+    100000: Lamppost_v1
+    100002: Lamppost_v2
+    100004: Lamppost_v3
+    100006: traffic_light_double_low
+    100008: traffic_light_double_tall_v1
+    100010: traffic_light_double_tall_v2
+    100012: traffic_light_single_low
+    100014: traffic_light_single_tall
+    100016: //RootNode
+    100018: traffic_light_double_tall_v003
+    100020: traffic_light_single_tall001
+    100022: traffic_light_double_tall_v2R
+    100024: traffic_light_single_tall_R
+    100026: traffic_light_single_low_v1
+    100028: traffic_light_single_low_v2
+    100030: traffic_light_single_low_v1R
+    100032: traffic_light_single_low_v2R
+    100034: traffic_light_single_low_NW
+    100036: traffic_light_single_low_v3
+    100038: traffic_light_single_low_v3R
+    100040: traffic_light_single_low_v4
+    100042: traffic_light_double_tall_v2 1
+    100044: traffic_light_double_tall_v3R
+    100046: traffic_light_double_tall_v3
+    100048: traffic_light_double_tall_v4R
+    100050: traffic_light_double_low_R
+    100052: traffic_light_double_tall_v4
+    100054: traffic_light_double_tall_v5R
+    100056: traffic_light_single_low_v5
+    400000: Lamppost_v1
+    400002: Lamppost_v2
+    400004: Lamppost_v3
+    400006: traffic_light_double_low
+    400008: traffic_light_double_tall_v1
+    400010: traffic_light_double_tall_v2
+    400012: traffic_light_single_low
+    400014: traffic_light_single_tall
+    400016: //RootNode
+    400018: traffic_light_double_tall_v003
+    400020: traffic_light_single_tall001
+    400022: traffic_light_double_tall_v2R
+    400024: traffic_light_single_tall_R
+    400026: traffic_light_single_low_v1
+    400028: traffic_light_single_low_v2
+    400030: traffic_light_single_low_v1R
+    400032: traffic_light_single_low_v2R
+    400034: traffic_light_single_low_NW
+    400036: traffic_light_single_low_v3
+    400038: traffic_light_single_low_v3R
+    400040: traffic_light_single_low_v4
+    400042: traffic_light_double_tall_v2 1
+    400044: traffic_light_double_tall_v3R
+    400046: traffic_light_double_tall_v3
+    400048: traffic_light_double_tall_v4R
+    400050: traffic_light_double_low_R
+    400052: traffic_light_double_tall_v4
+    400054: traffic_light_double_tall_v5R
+    400056: traffic_light_single_low_v5
+    2300000: Lamppost_v1
+    2300002: Lamppost_v2
+    2300004: Lamppost_v3
+    2300006: traffic_light_double_low
+    2300008: traffic_light_double_tall_v1
+    2300010: traffic_light_double_tall_v2
+    2300012: traffic_light_single_low
+    2300014: traffic_light_single_tall
+    2300016: traffic_light_double_tall_v003
+    2300018: traffic_light_single_tall001
+    2300020: traffic_light_double_tall_v2R
+    2300022: traffic_light_single_tall_R
+    2300024: traffic_light_single_low_v1
+    2300026: traffic_light_single_low_v2
+    2300028: traffic_light_single_low_v1R
+    2300030: traffic_light_single_low_v2R
+    2300032: traffic_light_single_low_NW
+    2300034: traffic_light_single_low_v3
+    2300036: traffic_light_single_low_v3R
+    2300038: traffic_light_single_low_v4
+    2300040: traffic_light_double_tall_v2 1
+    2300042: traffic_light_double_tall_v3R
+    2300044: traffic_light_double_tall_v3
+    2300046: traffic_light_double_tall_v4R
+    2300048: traffic_light_double_low_R
+    2300050: traffic_light_double_tall_v4
+    2300052: traffic_light_double_tall_v5R
+    2300054: traffic_light_single_low_v5
+    3300000: Lamppost_v1
+    3300002: Lamppost_v2
+    3300004: Lamppost_v3
+    3300006: traffic_light_double_low
+    3300008: traffic_light_double_tall_v1
+    3300010: traffic_light_double_tall_v2
+    3300012: traffic_light_single_low
+    3300014: traffic_light_single_tall
+    3300016: traffic_light_double_tall_v003
+    3300018: traffic_light_single_tall001
+    3300020: traffic_light_double_tall_v2R
+    3300022: traffic_light_single_tall_R
+    3300024: traffic_light_single_low_v1
+    3300026: traffic_light_single_low_v2
+    3300028: traffic_light_single_low_v1R
+    3300030: traffic_light_single_low_v2R
+    3300032: traffic_light_single_low_NW
+    3300034: traffic_light_single_low_v3
+    3300036: traffic_light_single_low_v3R
+    3300038: traffic_light_single_low_v4
+    3300040: traffic_light_double_tall_v2 1
+    3300042: traffic_light_double_tall_v3R
+    3300044: traffic_light_double_tall_v3
+    3300046: traffic_light_double_tall_v4R
+    3300048: traffic_light_double_low_R
+    3300050: traffic_light_double_tall_v4
+    3300052: traffic_light_double_tall_v5R
+    3300054: traffic_light_single_low_v5
+    4300000: Lamppost_v3
+    4300002: traffic_light_single_tall
+    4300004: Lamppost_v1
+    4300006: Lamppost_v2
+    4300008: traffic_light_double_low
+    4300010: traffic_light_double_tall_v1
+    4300012: traffic_light_double_tall_v2
+    4300014: traffic_light_single_low
+    4300016: traffic_light_double_tall_v003
+    4300018: traffic_light_single_tall001
+    4300020: traffic_light_double_tall_v2R
+    4300022: traffic_light_single_tall_R
+    4300024: traffic_light_single_low_v1
+    4300026: traffic_light_single_low_v2
+    4300028: traffic_light_single_low_v2R
+    4300030: traffic_light_single_low_v1R
+    4300032: traffic_light_single_low_NW
+    4300034: traffic_light_single_low_v3
+    4300036: traffic_light_single_low_v3R
+    4300038: traffic_light_single_low_v4
+    4300040: traffic_light_double_tall_v3R
+    4300042: traffic_light_double_tall_v2
+    4300044: traffic_light_double_tall_v4R
+    4300046: traffic_light_double_tall_v3
+    4300048: traffic_light_double_low_R
+    4300050: traffic_light_double_tall_v5R
+    4300052: traffic_light_double_tall_v4
+    4300054: traffic_light_single_low_v5
+    9500000: //RootNode
+  materials:
+    importMaterials: 0
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 0
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    optimizeMeshForGPU: 0
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
