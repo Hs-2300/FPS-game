@@ -4,6 +4,7 @@ using UnityEngine;
 using Photon.Pun;
 using Photon.Realtime;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class RoomList : MonoBehaviourPunCallbacks
 
@@ -102,9 +103,14 @@ public class RoomList : MonoBehaviourPunCallbacks
         }
     }
 
-    public void JoinRoomByName(string _name)
+    public void JoinRoomByName(string _name, int sceneIndex)
     {
         RoomManager.roomNameToJoin =_name;
         roomManagerGameObject.SetActive(true);
+    }
+
+    public void JoinRoomByName(string roomName)
+    {
+        JoinRoomByName(roomName, SceneManager.GetActiveScene().buildIndex);
     }
 }

@@ -7993,7 +7993,8 @@ MonoBehaviour:
   roomCam: {fileID: 1199393607}
   nameUI: {fileID: 1262114282}
   connectingUI: {fileID: 676643756}
-  roomNameToJoin: Test
+  chatUI: {fileID: 8849218412353060591}
+  roomNameToJoin: Inside site
   kills: 0
   deaths: 0
 --- !u!1 &1892899740
@@ -8579,6 +8580,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameChat
       objectReference: {fileID: 0}
+    - target: {fileID: 26200030937907280, guid: 46f4f7de9085c5f418bf2e18566b49fb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2198613800845428650, guid: 46f4f7de9085c5f418bf2e18566b49fb, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -8668,6 +8673,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 46f4f7de9085c5f418bf2e18566b49fb, type: 3}
+--- !u!1 &8849218412353060591 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 26200030937907280, guid: 46f4f7de9085c5f418bf2e18566b49fb, type: 3}
+  m_PrefabInstance: {fileID: 8849218412353060590}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

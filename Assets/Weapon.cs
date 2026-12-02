@@ -112,6 +112,7 @@ public class Weapon : MonoBehaviour
     {
         PhotonView ownerView = GetComponentInParent<PhotonView>();
         if (ownerView != null && !ownerView.IsMine) return;
+        if (Gamechat.isInputFiledToggled) return;
         // 冷却尚未结束时，按本帧耗时递减。
         if (nextFire > 0)
             // Time.deltaTime 是上一帧到当前帧的时间间隔。

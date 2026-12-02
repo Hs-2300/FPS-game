@@ -11,7 +11,8 @@ public class Gamechat : MonoBehaviour
     public TextMeshProUGUI chatText;
     public TMP_InputField inputField;
     
-    private bool isInputFiledToggled;
+    [HideInInspector]
+    public static bool isInputFiledToggled;
 
     // Update is called once per frame
     void Update()
@@ -59,7 +60,7 @@ public class Gamechat : MonoBehaviour
     [PunRPC]
     public void SendChatMessage(string _message)
     {
-        chatText.text = chatText + "\n" + _message;//换行
+        chatText.text = chatText.text + "\n" + _message;//换行
     }
 
 }

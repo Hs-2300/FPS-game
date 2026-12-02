@@ -23,6 +23,8 @@ public class WeaponSwitcher : MonoBehaviour
             return;
         }
 
+        if (Gamechat.isInputFiledToggled) return;
+
         int previousSelectedWeapon = selectedWeapon;
 
         for (int i = 0; i < Mathf.Min(transform.childCount, 9); i++)

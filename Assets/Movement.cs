@@ -60,6 +60,14 @@ public class Movement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (Gamechat.isInputFiledToggled)
+        {
+            input = Vector2.zero;
+            Sprinting = false;
+            Jumping = false;
+            return;
+        }
+
         //GetAxisRaw() 读取未经平滑处理的轴值，按键响应更直接。
         input = new Vector2
         (x:Input.GetAxisRaw("Horizontal"),  //水平轴, A/D

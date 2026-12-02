@@ -22,6 +22,7 @@ public class RoomManager : MonoBehaviourPunCallbacks
     [Space]
     public GameObject nameUI;
     public GameObject connectingUI;
+    public GameObject chatUI;
 
     private string nickname = "Unnamed";
 
@@ -56,6 +57,7 @@ public class RoomManager : MonoBehaviourPunCallbacks
 
         nameUI.SetActive(false);
         connectingUI.SetActive(true);
+        if (chatUI != null) chatUI.SetActive(true);//与ConnectingScreen 同时显示
     }
 
 
